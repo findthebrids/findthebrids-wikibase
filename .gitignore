@@ -3,3 +3,6 @@
 
 # Ignore mkdocs site folder from building
 site/
+
+# Ignore IntelliJ IDE folder
+.idea
