@@ -21,7 +21,25 @@ def main():
         print("An exception seems to have occurred: "+str(e))
         return 1
 
-    print("This is incomplete currently, not passing by!")
+    header_text = "\n".join(json_config["header"]).splitlines()
+    brid_list = json_config["brids"]
+    header_lines=[]
+    header_lines.extend(header_text)
+    header_lines.append(json_config["css"])
+    header_lines.append("")
+    brids = []
+    for brid in brid_list:
+        # brid: name
+        # img: image location
+        # md: markdown doc
+        line = f"### ![{brid["brid"]} image preview]({brid["img"]}) [{brid["brid"]}]({brid["md"]}.md)"
+        brids.append(line)
+    brids.sort()
+    header_lines.extend(brids)
+    file_output = "\n".join(header_lines)
+    with open("index.md","w") as f: f.write(file_output)
+    return 0
 
 
 if __name__ == "__main__": sys.exit(main())
+
