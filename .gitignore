@@ -6,3 +6,4 @@ site/
 
 # Ignore IntelliJ IDE folder
 .idea
+.venv
