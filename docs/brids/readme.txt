@@ -7,3 +7,5 @@ replacing content with the content but yeah
 
 index.md is the main file listing all the brids available
 
+Below is not true for now until script complete
+scripts/mkindex.py is the script that makes the index.md so DO NOT modify index.md (you can, but it will be overwritten next time I run it)
